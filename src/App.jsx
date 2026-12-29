@@ -44,7 +44,7 @@ export default function App() {
 
       const ai = new GoogleGenAI({ apiKey });
       const res = await ai.models.generateContent({
-        model: "gemini-2.5-flash",
+        model: "gemini-3.5-flash-lite",
         contents: `Subject: ${subject}\nExplain clearly with headings, concise points, and one practical example:\n${question}`,
       });
 
